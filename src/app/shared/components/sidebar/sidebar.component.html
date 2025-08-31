@@ -1,0 +1,16 @@
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<nav class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <div class="logo">{{ title }}</div>
+    </div>
+    <div class="nav-menu">
+        @for(menu of itemMenus; track menu.id) {
+        <a [routerLink]="menu.path" routerLinkActive="active"
+            class="nav-item">
+            <span class="nav-icon">{{ menu.icon }}</span>
+            {{ menu.title }}
+        </a>
+        }
+    </div>
+</nav>

@@ -1,0 +1,35 @@
+<div class="content">
+    <h1 class="page-title">Sản phẩm</h1>
+
+    <div class="table-container">
+        <div class="table-header">
+            <h2 class="table-title">Danh sách sản phẩm</h2>
+        </div>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Tên sản phẩm</th>
+                    <th>Giá tiền</th>
+                    <th>Số lượng</th>
+                    <th>Ngày tạo</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (product of products; track product.id) {
+                <tr>
+                    <td>#{{ product.id }}</td>
+                    <td>{{ product.name }}</td>
+                    <td>{{ product.price | formatPrice }}</td>
+                    <td>{{ product.quantity }}</td>
+                    <td>{{ product.created_at }}</td>
+                </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@if (isLoading) {
+    <app-loadding/>
+}
