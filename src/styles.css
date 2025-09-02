@@ -1,5 +1,24 @@
 /* You can add global styles to this file, and also import other style files */
-
+:root {
+    --background: #ffffff;
+    --foreground: #475569;
+    --card: #f1f5f9;
+    --card-foreground: #475569;
+    --primary: #059669;
+    --primary-foreground: #ffffff;
+    --secondary: #10b981;
+    --secondary-foreground: #ffffff;
+    --muted: #f1f5f9;
+    --muted-foreground: #64748b;
+    --accent: #10b981;
+    --accent-foreground: #ffffff;
+    --destructive: #ea580c;
+    --destructive-foreground: #ffffff;
+    --border: #e5e7eb;
+    --input: #ffffff;
+    --ring: rgba(5, 150, 105, 0.5);
+    --radius: 0.5rem;
+}
 
 * {
     margin: 0;
@@ -129,12 +148,14 @@ body {
 }
 
 .notification-btn {
-    background: none;
+    background: #059669;
     border: none;
-    font-size: 1.25rem;
+    font-size: 16px;
     cursor: pointer;
-    color: #64748b;
+    color: #011127;
     position: relative;
+    padding: 5px;
+    border-radius: 5px;
 }
 
 .notification-badge {
